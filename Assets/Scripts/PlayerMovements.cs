@@ -89,7 +89,7 @@ public class PlayerMovement : MonoBehaviour
         if (animator != null)
         {
             animator.SetFloat("Speed", Mathf.Abs(_rigidBody.linearVelocity.x));
-            animator.SetBool("isJumping", !isGrounded && _rigidBody.linearVelocity.y > 0f);
+            animator.SetBool("isJumping", !isGrounded);
         }
     }
 }
